@@ -1,0 +1,7 @@
+severity,check,affected_rows,details
+warning,pieces_eq_0,16,Hay sets con pieces = 0.
+warning,pieces_missing,3924,Hay sets con pieces faltante.
+warning,us_retail_price_null_or_0,11475,Hay sets sin precio retail valido en EE.UU.
+warning,agerange_min_missing,11670,Hay sets sin edad minima en la fuente.
+warning,thumbnail_missing,1006,Hay sets sin thumbnailURL.
+warning,image_missing,1006,Hay sets sin imageURL.

@@ -1,0 +1,79 @@
+retrieval_mode,query_id,query,intent_tags,top1_useful,top3_useful,top10_acceptable,precision_at_3,precision_at_10,avg_relevance,distinct_themes_top10,distinct_subthemes_top10,variety_top10,manual_coverage
+hybrid,q01,quiero un technic grande para adulto,"tema/franquicia,nino/adulto,tamano/dificultad",1.0,1.0,1.0,1.0,1.0,2.0,1,2,0.16666666666666666,0.0
+hybrid,q02,algo barato de star wars,"tema/franquicia,precio",1.0,1.0,1.0,1.0,1.0,2.0,1,10,0.55,0.0
+hybrid,q03,un set para nino pequeno,nino/adulto,1.0,1.0,1.0,1.0,1.0,1.8,7,8,0.75,0.0
+hybrid,q04,algo de carros,tema/franquicia,1.0,1.0,1.0,1.0,1.0,2.0,9,8,0.85,0.0
+hybrid,q05,quiero una nave espacial,tema/franquicia,1.0,1.0,1.0,1.0,1.0,2.0,4,10,0.7,0.0
+hybrid,q06,quiero algo dificil para construir,tamano/dificultad,1.0,1.0,1.0,1.0,1.0,2.0,9,5,0.7,0.0
+hybrid,q07,lego architecture para adulto,"tema/franquicia,nino/adulto",1.0,1.0,1.0,1.0,1.0,2.0,1,4,0.25,0.0
+hybrid,q08,castillo grande con muchas piezas,"tema/franquicia,tamano/dificultad",1.0,1.0,1.0,1.0,1.0,2.0,9,8,0.85,0.0
+hybrid,q09,algo de harry potter barato,"tema/franquicia,precio",1.0,1.0,1.0,1.0,1.0,2.0,1,9,0.5,0.0
+hybrid,q10,busco flores para decorar,decoracion/display,1.0,1.0,1.0,1.0,1.0,2.0,10,8,0.9,0.0
+hybrid,q12,set de dinosaurios para ninos,"tema/franquicia,nino/adulto",1.0,1.0,1.0,0.6666666666666666,1.0,1.5,7,7,0.7,0.0
+hybrid,q13,vehiculo technic no muy caro,"tema/franquicia,precio",1.0,1.0,1.0,1.0,1.0,2.0,1,1,0.1,0.0
+hybrid,q14,regalo lego para 5 anos,nino/adulto,1.0,1.0,1.0,1.0,1.0,1.8,7,6,0.65,0.0
+hybrid,q15,ciudad con policias,tema/franquicia,1.0,1.0,1.0,1.0,1.0,1.9,1,5,0.3,0.0
+hybrid,q16,big technic car for adults,"tema/franquicia,nino/adulto,tamano/dificultad",1.0,1.0,1.0,1.0,1.0,2.0,1,2,0.16666666666666666,0.0
+hybrid,q17,cheap star wars set,"tema/franquicia,precio",1.0,1.0,1.0,1.0,1.0,2.0,1,10,0.55,0.0
+hybrid,q18,lego set for small child,nino/adulto,1.0,1.0,1.0,1.0,1.0,1.9,5,7,0.6,0.0
+hybrid,q19,difficult build with many pieces,tamano/dificultad,1.0,1.0,1.0,1.0,1.0,2.0,9,5,0.7,0.0
+hybrid,q20,spaceship model,tema/franquicia,1.0,1.0,1.0,1.0,0.6,1.2,10,8,0.9,0.0
+hybrid,q21,display set for collectors,"decoracion/display,nino/adulto",1.0,1.0,1.0,1.0,1.0,1.5,8,10,0.9,0.0
+hybrid,q22,affordable car set,"tema/franquicia,precio",1.0,1.0,1.0,1.0,1.0,2.0,9,9,0.9,0.0
+hybrid,q23,harry potter castle,tema/franquicia,1.0,1.0,1.0,1.0,1.0,1.6,1,10,0.55,0.0
+hybrid,q24,train set with minifigures,tema/franquicia,1.0,1.0,1.0,1.0,1.0,2.0,1,4,0.25,0.0
+hybrid,q25,architecture landmark for adults,"tema/franquicia,nino/adulto,decoracion/display",1.0,1.0,1.0,1.0,1.0,2.0,1,4,0.25,0.0
+hybrid,q26,beginner lego set,"nino/adulto,tamano/dificultad",1.0,1.0,1.0,1.0,1.0,2.0,8,9,0.85,0.0
+hybrid,q27,flowers for decoration,decoracion/display,1.0,1.0,1.0,1.0,1.0,2.0,10,8,0.9,0.0
+semantic_dense,q01,quiero un technic grande para adulto,"tema/franquicia,nino/adulto,tamano/dificultad",1.0,1.0,1.0,1.0,1.0,2.0,1,2,0.16666666666666666,0.0
+semantic_dense,q02,algo barato de star wars,"tema/franquicia,precio",1.0,1.0,1.0,1.0,1.0,2.0,1,10,0.55,0.0
+semantic_dense,q03,un set para nino pequeno,nino/adulto,1.0,1.0,1.0,1.0,1.0,1.8,7,6,0.65,0.0
+semantic_dense,q04,algo de carros,tema/franquicia,1.0,1.0,1.0,1.0,1.0,2.0,10,9,0.95,0.0
+semantic_dense,q05,quiero una nave espacial,tema/franquicia,1.0,1.0,1.0,1.0,1.0,2.0,4,9,0.65,0.0
+semantic_dense,q06,quiero algo dificil para construir,tamano/dificultad,1.0,1.0,1.0,1.0,1.0,2.0,10,4,0.7,0.0
+semantic_dense,q07,lego architecture para adulto,"tema/franquicia,nino/adulto",1.0,1.0,1.0,1.0,1.0,2.0,1,4,0.25,0.0
+semantic_dense,q08,castillo grande con muchas piezas,"tema/franquicia,tamano/dificultad",1.0,1.0,1.0,1.0,1.0,2.0,8,9,0.85,0.0
+semantic_dense,q09,algo de harry potter barato,"tema/franquicia,precio",1.0,1.0,1.0,1.0,1.0,2.0,1,10,0.55,0.0
+semantic_dense,q10,busco flores para decorar,decoracion/display,1.0,1.0,1.0,1.0,1.0,2.0,10,8,0.9,0.0
+semantic_dense,q12,set de dinosaurios para ninos,"tema/franquicia,nino/adulto",1.0,1.0,1.0,0.6666666666666666,1.0,1.3,8,8,0.8,0.0
+semantic_dense,q13,vehiculo technic no muy caro,"tema/franquicia,precio",1.0,1.0,1.0,1.0,1.0,2.0,1,1,0.1,0.0
+semantic_dense,q14,regalo lego para 5 anos,nino/adulto,1.0,1.0,1.0,1.0,1.0,1.9,7,7,0.7,0.0
+semantic_dense,q15,ciudad con policias,tema/franquicia,1.0,1.0,1.0,1.0,1.0,1.8,1,6,0.35,0.0
+semantic_dense,q16,big technic car for adults,"tema/franquicia,nino/adulto,tamano/dificultad",1.0,1.0,1.0,1.0,1.0,2.0,1,2,0.16666666666666666,0.0
+semantic_dense,q17,cheap star wars set,"tema/franquicia,precio",1.0,1.0,1.0,1.0,1.0,2.0,1,10,0.55,0.0
+semantic_dense,q18,lego set for small child,nino/adulto,1.0,1.0,1.0,1.0,1.0,1.8,6,5,0.55,0.0
+semantic_dense,q19,difficult build with many pieces,tamano/dificultad,1.0,1.0,1.0,1.0,1.0,2.0,10,4,0.7,0.0
+semantic_dense,q20,spaceship model,tema/franquicia,0.0,1.0,1.0,0.3333333333333333,0.4,0.8,7,9,0.8,0.0
+semantic_dense,q21,display set for collectors,"decoracion/display,nino/adulto",1.0,1.0,1.0,0.6666666666666666,1.0,1.5,8,10,0.9,0.0
+semantic_dense,q22,affordable car set,"tema/franquicia,precio",1.0,1.0,1.0,1.0,1.0,2.0,9,10,0.95,0.0
+semantic_dense,q23,harry potter castle,tema/franquicia,1.0,1.0,1.0,1.0,1.0,1.6,1,9,0.5,0.0
+semantic_dense,q24,train set with minifigures,tema/franquicia,1.0,1.0,1.0,1.0,1.0,2.0,1,3,0.2,0.0
+semantic_dense,q25,architecture landmark for adults,"tema/franquicia,nino/adulto,decoracion/display",1.0,1.0,1.0,1.0,1.0,2.0,1,4,0.25,0.0
+semantic_dense,q26,beginner lego set,"nino/adulto,tamano/dificultad",1.0,1.0,1.0,1.0,1.0,2.0,10,6,0.8,0.0
+semantic_dense,q27,flowers for decoration,decoracion/display,1.0,1.0,1.0,1.0,1.0,2.0,10,8,0.9,0.0
+tfidf,q01,quiero un technic grande para adulto,"tema/franquicia,nino/adulto,tamano/dificultad",1.0,1.0,1.0,1.0,1.0,2.0,1,2,0.16666666666666666,0.0
+tfidf,q02,algo barato de star wars,"tema/franquicia,precio",1.0,1.0,1.0,1.0,1.0,2.0,1,8,0.45,0.0
+tfidf,q03,un set para nino pequeno,nino/adulto,1.0,1.0,1.0,1.0,1.0,2.0,4,7,0.55,0.0
+tfidf,q04,algo de carros,tema/franquicia,1.0,1.0,1.0,1.0,1.0,2.0,7,7,0.7,0.0
+tfidf,q05,quiero una nave espacial,tema/franquicia,1.0,1.0,1.0,1.0,1.0,2.0,1,9,0.5,0.0
+tfidf,q06,quiero algo dificil para construir,tamano/dificultad,1.0,1.0,1.0,1.0,1.0,2.0,4,7,0.55,0.0
+tfidf,q07,lego architecture para adulto,"tema/franquicia,nino/adulto",1.0,1.0,1.0,1.0,1.0,2.0,1,4,0.25,0.0
+tfidf,q08,castillo grande con muchas piezas,"tema/franquicia,tamano/dificultad",1.0,1.0,1.0,1.0,1.0,1.9,9,7,0.8,0.0
+tfidf,q09,algo de harry potter barato,"tema/franquicia,precio",1.0,1.0,1.0,1.0,1.0,2.0,1,8,0.45,0.0
+tfidf,q10,busco flores para decorar,decoracion/display,1.0,1.0,1.0,1.0,1.0,2.0,9,6,0.75,0.0
+tfidf,q12,set de dinosaurios para ninos,"tema/franquicia,nino/adulto",1.0,1.0,1.0,0.6666666666666666,1.0,1.5,5,6,0.55,0.0
+tfidf,q13,vehiculo technic no muy caro,"tema/franquicia,precio",1.0,1.0,1.0,1.0,1.0,2.0,1,2,0.15,0.0
+tfidf,q14,regalo lego para 5 anos,nino/adulto,1.0,1.0,1.0,1.0,1.0,2.0,3,7,0.5,0.0
+tfidf,q15,ciudad con policias,tema/franquicia,0.0,1.0,1.0,0.3333333333333333,1.0,1.6,1,6,0.35,0.0
+tfidf,q16,big technic car for adults,"tema/franquicia,nino/adulto,tamano/dificultad",1.0,1.0,1.0,1.0,1.0,2.0,1,2,0.16666666666666666,0.0
+tfidf,q17,cheap star wars set,"tema/franquicia,precio",1.0,1.0,1.0,1.0,1.0,2.0,1,8,0.45,0.0
+tfidf,q18,lego set for small child,nino/adulto,1.0,1.0,1.0,1.0,1.0,2.0,3,8,0.55,0.0
+tfidf,q19,difficult build with many pieces,tamano/dificultad,1.0,1.0,1.0,1.0,1.0,2.0,4,7,0.55,0.0
+tfidf,q20,spaceship model,tema/franquicia,1.0,1.0,1.0,1.0,0.6,1.2,8,8,0.8,0.0
+tfidf,q21,display set for collectors,"decoracion/display,nino/adulto",1.0,1.0,1.0,0.6666666666666666,1.0,1.6,5,10,0.75,0.0
+tfidf,q22,affordable car set,"tema/franquicia,precio",1.0,1.0,1.0,1.0,1.0,2.0,8,7,0.75,0.0
+tfidf,q23,harry potter castle,tema/franquicia,0.0,0.0,1.0,0.0,1.0,1.2,1,7,0.4,0.0
+tfidf,q24,train set with minifigures,tema/franquicia,1.0,1.0,1.0,1.0,1.0,2.0,1,6,0.35,0.0
+tfidf,q25,architecture landmark for adults,"tema/franquicia,nino/adulto,decoracion/display",1.0,1.0,1.0,1.0,1.0,2.0,1,4,0.25,0.0
+tfidf,q26,beginner lego set,"nino/adulto,tamano/dificultad",1.0,1.0,1.0,1.0,1.0,2.0,6,8,0.7,0.0
+tfidf,q27,flowers for decoration,decoracion/display,1.0,1.0,1.0,1.0,1.0,2.0,9,6,0.75,0.0

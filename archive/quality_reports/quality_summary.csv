@@ -1,0 +1,56 @@
+section,metric,value,details
+dataset,row_count,18457,Cantidad total de filas en lego_sets.csv
+dataset,column_count,14,Cantidad total de columnas
+keys,duplicate_set_id,0,Cantidad de duplicados por set_id
+dtypes,set_id,object,Tipo de dato inferido por pandas
+dtypes,name,object,Tipo de dato inferido por pandas
+dtypes,year,int64,Tipo de dato inferido por pandas
+dtypes,theme,object,Tipo de dato inferido por pandas
+dtypes,subtheme,object,Tipo de dato inferido por pandas
+dtypes,themeGroup,object,Tipo de dato inferido por pandas
+dtypes,category,object,Tipo de dato inferido por pandas
+dtypes,pieces,float64,Tipo de dato inferido por pandas
+dtypes,minifigs,float64,Tipo de dato inferido por pandas
+dtypes,agerange_min,float64,Tipo de dato inferido por pandas
+dtypes,US_retailPrice,float64,Tipo de dato inferido por pandas
+dtypes,bricksetURL,object,Tipo de dato inferido por pandas
+dtypes,thumbnailURL,object,Tipo de dato inferido por pandas
+dtypes,imageURL,object,Tipo de dato inferido por pandas
+nulls,set_id,0,Cantidad de valores nulos por columna
+nulls,name,0,Cantidad de valores nulos por columna
+nulls,year,0,Cantidad de valores nulos por columna
+nulls,theme,0,Cantidad de valores nulos por columna
+nulls,subtheme,3556,Cantidad de valores nulos por columna
+nulls,themeGroup,2,Cantidad de valores nulos por columna
+nulls,category,0,Cantidad de valores nulos por columna
+nulls,pieces,3924,Cantidad de valores nulos por columna
+nulls,minifigs,10058,Cantidad de valores nulos por columna
+nulls,agerange_min,11670,Cantidad de valores nulos por columna
+nulls,US_retailPrice,11475,Cantidad de valores nulos por columna
+nulls,bricksetURL,0,Cantidad de valores nulos por columna
+nulls,thumbnailURL,1006,Cantidad de valores nulos por columna
+nulls,imageURL,1006,Cantidad de valores nulos por columna
+categorical_uniques,theme,154,Cantidad de valores unicos en columna categorica
+categorical_uniques,subtheme,895,Cantidad de valores unicos en columna categorica
+categorical_uniques,themeGroup,16,Cantidad de valores unicos en columna categorica
+categorical_uniques,category,7,Cantidad de valores unicos en columna categorica
+ranges,year_min,1970.0,Valor minimo observado
+ranges,year_max,2022.0,Valor maximo observado
+ranges,year_nulls,0,Cantidad de nulos en la columna
+ranges,year_zeros,0,Cantidad de ceros en la columna
+ranges,pieces_min,0.0,Valor minimo observado
+ranges,pieces_max,11695.0,Valor maximo observado
+ranges,pieces_nulls,3924,Cantidad de nulos en la columna
+ranges,pieces_zeros,16,Cantidad de ceros en la columna
+ranges,minifigs_min,1.0,Valor minimo observado
+ranges,minifigs_max,80.0,Valor maximo observado
+ranges,minifigs_nulls,10058,Cantidad de nulos en la columna
+ranges,minifigs_zeros,0,Cantidad de ceros en la columna
+ranges,agerange_min_min,1.0,Valor minimo observado
+ranges,agerange_min_max,18.0,Valor maximo observado
+ranges,agerange_min_nulls,11670,Cantidad de nulos en la columna
+ranges,agerange_min_zeros,0,Cantidad de ceros en la columna
+ranges,US_retailPrice_min,1.49,Valor minimo observado
+ranges,US_retailPrice_max,849.99,Valor maximo observado
+ranges,US_retailPrice_nulls,11475,Cantidad de nulos en la columna
+ranges,US_retailPrice_zeros,0,Cantidad de ceros en la columna
